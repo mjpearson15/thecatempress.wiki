@@ -1,0 +1,2 @@
+
+There proved to be almost no difficulties for this lab. I was able to easily create and open my virtual machine. There was a bit of confusion when saving the files and snipping pictures to include as my submission but I was able to get through it. The import was rather slow but I was then able to power on the virtual machine.   
